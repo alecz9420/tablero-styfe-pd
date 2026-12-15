@@ -757,7 +757,7 @@ glosario = html.Details([
                     ], style={"marginTop": "5px", "marginBottom": "10px", "listStyleType": "circle"})
                 ]),
                 html.Li([
-                    html.Strong("A partir de enero 2026"), # Nota: Verifica si querías decir 2027, aquí dejé el texto original
+                    html.Strong("A partir de enero 2026"), 
                     html.Ul([
                         html.Li("Vehículos de 4 ruedas con motor: 48%"),
                         html.Li("Vehículos de 2 ruedas con motor: 32%"),
